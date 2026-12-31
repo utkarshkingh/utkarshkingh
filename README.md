@@ -8,8 +8,7 @@
 
 ---
 
-- 🔭 **AI Engineer** at a consulting firm in **Munich**.
-- 🧠 Previously at **Siemens AG** (multi-agent backends, RAG pipelines and production observability on Azure), **Siemens Healthineers** (medical imaging / deep learning) and **JSW Group** (predictive maintenance & forecasting).
+- 🔭 **AI Engineer** at a consulting firm in **Munich**, ex-**Siemens**
 - 🎓 **MSc. Computational Engineering (CS) @ FAU Erlangen** — thesis on real-time computer vision for 3D medical imaging.
 - 🌱 Currently exploring **Small Multimodal Models** and agentic workflows.
 - 📫 Reach me at **theutkarshsingh@gmail.com**
