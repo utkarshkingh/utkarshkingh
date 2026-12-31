@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Utkarsh Singh</h1>
-<h3 align="center">AI Software Engineer | Generative AI · Agentic Systems · MLOps</h3>
+<h3 align="center">AI Engineer | Generative AI · Agentic Systems · MLOps</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/utkarsh1111" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -8,8 +8,8 @@
 
 ---
 
-- 🔭 AI Software Engineer (Working Student) **@ Siemens AG** — building multi-agent backends, RAG pipelines, and production observability on Azure.
-- 🧠 Previously at **Siemens Healthineers** (medical imaging / deep learning) and **JSW Group** (predictive maintenance & forecasting).
+- 🔭 **AI Engineer** at a consulting firm in **Munich**.
+- 🧠 Previously at **Siemens AG** (multi-agent backends, RAG pipelines and production observability on Azure), **Siemens Healthineers** (medical imaging / deep learning) and **JSW Group** (predictive maintenance & forecasting).
 - 🎓 **MSc. Computational Engineering (CS) @ FAU Erlangen** — thesis on real-time computer vision for 3D medical imaging.
 - 🌱 Currently exploring **Small Multimodal Models** and agentic workflows.
 - 📫 Reach me at **theutkarshsingh@gmail.com**
