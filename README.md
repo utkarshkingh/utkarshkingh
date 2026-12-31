@@ -8,7 +8,7 @@
 
 ---
 
-- 🔭 **AI Engineer** at a consulting firm in **Munich**, ex-**Siemens**
+- 🔭 **AI Engineer** at a consulting firm in **Munich**, ex-**Siemens**, ex-**Siemens Healthineers**
 - 🎓 **MSc. Computational Engineering (CS) @ FAU Erlangen** — thesis on real-time computer vision for 3D medical imaging.
 - 🌱 Currently exploring **Small Multimodal Models** and agentic workflows.
 - 📫 Reach me at **theutkarshsingh@gmail.com**
